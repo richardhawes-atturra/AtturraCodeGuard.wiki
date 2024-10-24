@@ -20,14 +20,17 @@ Stay up to date with the latest updates, features, bug fixes, and improvements f
 
 For a complete history of changes, visit our [Change Log](Atturra-CodeGuard/6.-Change-Log.md).
 
+## Roadmap
+To see what's up and coming, see our [Roadmap](https://github.com/users/richardhawes-atturra/projects/1).
+
 ## Feedback / Issues Reporting
 We value your feedback! If you have suggestions for new features, encounter any issues, or would like to request changes, please let us know.
 
-**Submit Feedback**: Use our feedback form to share your thoughts or feature requests. *Coming Soon*
+**Submit Feedback**: Use our feedback form to share your thoughts or feature requests  via [GitHub Issues](https://github.com/richardhawes-atturra/AtturraCodeGuard/issues).
 
-**Report an Issue**: Found a bug? Report it via GitHub Issues *Coming Soon* or contact Atturra Support
+**Report an Issue**: Found a bug? Report it via [GitHub Issues](https://github.com/richardhawes-atturra/AtturraCodeGuard/issues).
 
-**Track Progress**: Follow the status of reported issues and change requests on our public issue tracker. *Coming Soon*
+**Track Progress**: Follow the status of reported issues and change requests on our [public issue tracker](https://github.com/users/richardhawes-atturra/projects/2/views/1).
 
 ## Table of Contents
 - [How It Works](Atturra-CodeGuard/1.-How-It-Works.md)
