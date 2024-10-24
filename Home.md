@@ -18,7 +18,7 @@ You will receive a license key and credentials after purchase. Refer to the Setu
 ## Release / Change Log
 Stay up to date with the latest updates, features, bug fixes, and improvements for Atturra CodeGuard. Each new version includes a detailed list of changes to help you track what’s new and what has been fixed.
 
-For a complete history of changes, visit our [Change Log](Atturra-CodeGuard/6.-Change-Log.md).
+For a complete history of changes, visit our [Change Log](6.-Change-Log).
 
 ## Roadmap
 To see what's up and coming, see our [Roadmap](https://github.com/users/richardhawes-atturra/projects/1).
@@ -34,10 +34,10 @@ We value your feedback! If you have suggestions for new features, encounter any 
 
 ## Table of Contents
 - [How It Works](1.-How-It-Works)
-- [Getting Started](2.-Getting-Started.md)
-- [Using CodeGuard](Atturra-CodeGuard/3.-Using-CodeGuard.md)
-- [Interpreting Reports](Atturra-CodeGuard/4.-Interpreting-Reports.md)
-- [FAQs & Troubleshooting](Atturra-CodeGuard/5.-Faqs-And-Troubleshooting.md)
-- [Release / Change Log](Atturra-CodeGuard/6.-Change-Log.md)
+- [Getting Started](2.-Getting-Started)
+- [Using CodeGuard](3.-Using-CodeGuard)
+- [Interpreting Reports](4.-Interpreting-Reports)
+- [FAQs & Troubleshooting](5.-Faqs-And-Troubleshooting)
+- [Release / Change Log](6.-Change-Log)
 - [Feedback / Issues Reporting](#feedback--issues-reporting)
-- [Contact & Support](Atturra-CodeGuard/7.-Contact-Support.md)
+- [Contact & Support](7.-Contact-Support)
