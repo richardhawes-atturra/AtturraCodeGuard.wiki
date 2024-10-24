@@ -33,7 +33,7 @@ We value your feedback! If you have suggestions for new features, encounter any 
 **Track Progress**: Follow the status of reported issues and change requests on our [public issue tracker](https://github.com/users/richardhawes-atturra/projects/2/views/1).
 
 ## Table of Contents
-- [How It Works](Atturra-CodeGuard/1.-How-It-Works.md)
+- [How It Works](Atturra-CodeGuard/1.-How-It-Works)
 - [Getting Started](Atturra-CodeGuard/2.-Getting-Started.md)
 - [Using CodeGuard](Atturra-CodeGuard/3.-Using-CodeGuard.md)
 - [Interpreting Reports](Atturra-CodeGuard/4.-Interpreting-Reports.md)
