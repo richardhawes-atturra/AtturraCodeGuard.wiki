@@ -13,7 +13,7 @@
 ## Licensing Information
 Atturra CodeGuard requires a valid license to operate. To obtain a license, please fill out the following form to [Contact Us](https://atturra.com/au-en/contact-us/?nature_of_query=Automation%20and%20Integration&message=Atturra%20CodeGuard%20Enquiry:) for more details.
 
-You will receive a license key and credentials after purchase. Refer to the Setup & Configuration section on how to use this.
+You will receive a license key and credentials after purchase. Refer to the [Getting Started](2.-Getting-Started) section on how to use this.
 
 ## Release / Change Log
 Stay up to date with the latest updates, features, bug fixes, and improvements for Atturra CodeGuard. Each new version includes a detailed list of changes to help you track what’s new and what has been fixed.
