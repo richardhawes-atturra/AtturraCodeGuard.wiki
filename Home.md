@@ -1,8 +1,12 @@
 # Welcome to Atturra CodeGuard
-**Atturra CodeGuard** is an automated code review tool designed specifically for Boomi integrations. It helps maintain consistent, high-quality code by seamlessly integrating into your development process, providing real-time insights, and ensuring flawless code every time.
+**Atturra CodeGuard** is a cloud-hosted platform built to support Boomi developers and administrators with both **automated code reviews** and **platform health insights**. Whether you're building new integrations or managing an enterprise-scale environment, CodeGuard helps you maintain quality, reliability, and control.
 
 ## Key Features
-* **Easy Access via Secure API Integration** - Quickly integrate CodeGuard into your Boomi environment with a secure API setup. Start reviewing your components with just your AtomSphere API and CodeGuard credentials.
+* **Component Review** - Automatically review Boomi components against Atturra’s best practices and coding standards. Detect errors, enforce naming conventions, and identify missing references or risky configurations using real-time analysis of component XML.
+
+* **Health Assist: Environment Snapshot** - Gain a comprehensive, read-only snapshot of your Boomi platform. See deployed environments, Atoms, and runtime statuses to support platform governance and operational health checks.
+
+* **Easy Access via Secure API Integration** - Connect securely using your Boomi AtomSphere API credentials and CodeGuard access keys. Start running reviews and environment checks with minimal setup.
 
 * **Automated Code Reviews** - CodeGuard automatically applies Atturra's coding standards, analysing your Boomi component XMLs for errors, best practices, and missing references.
 
